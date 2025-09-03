@@ -1,0 +1,15 @@
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\bin\Debug\net9.0\FuneralServicesManagement.Application.deps.json
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\bin\Debug\net9.0\FuneralServicesManagement.Application.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\bin\Debug\net9.0\FuneralServicesManagement.Application.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\bin\Debug\net9.0\FuneralServicesManagement.Domain.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\bin\Debug\net9.0\FuneralServicesManagement.Domain.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.csproj.AssemblyReference.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.AssemblyInfoInputs.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.AssemblyInfo.cs
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralS.EAE07FCF.Up2Date
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\refint\FuneralServicesManagement.Application.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\FuneralServicesManagement.Application.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Application\obj\Debug\net9.0\ref\FuneralServicesManagement.Application.dll

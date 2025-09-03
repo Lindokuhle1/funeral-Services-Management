@@ -1,0 +1,11 @@
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\bin\Debug\net9.0\FuneralServicesManagement.Domain.deps.json
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\bin\Debug\net9.0\FuneralServicesManagement.Domain.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\bin\Debug\net9.0\FuneralServicesManagement.Domain.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\FuneralServicesManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\FuneralServicesManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\FuneralServicesManagement.Domain.AssemblyInfo.cs
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\FuneralServicesManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\FuneralServicesManagement.Domain.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\refint\FuneralServicesManagement.Domain.dll
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\FuneralServicesManagement.Domain.pdb
+C:\Users\lindo\OneDrive - Maxwell and Spark\Desktop\Funeral Services Managemnet\FuneralServicesManagement\FuneralServicesManagement.Domain\obj\Debug\net9.0\ref\FuneralServicesManagement.Domain.dll
